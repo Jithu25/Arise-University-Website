@@ -1,0 +1,539 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Read the latest education, AI, Data Science and technology articles from Arise University.">
+
+    <title>Arise University | Blog</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <section class="sub-header">
+
+        <nav>
+
+            <a href="index.html">
+                <img src="eduford_img/logo arise.png" alt="Arise University Logo">
+            </a>
+
+            <div class="nav-links" id="navLinks">
+
+                <i class="fa-solid fa-xmark close-menu" onclick="hideMenu()"></i>
+
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html" class="active">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+
+            </div>
+
+            <div class="nav-actions">
+
+                <button class="theme-btn" onclick="toggleTheme()">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <i class="fa-solid fa-bars menu-btn" onclick="showMenu()"></i>
+
+            </div>
+
+        </nav>
+
+        <h1>Arise University Blog</h1>
+
+    </section>
+
+
+    <!-- ================= BLOG ================= -->
+
+    <section class="blog-content">
+
+        <div class="row">
+
+            <div class="blog-left">
+
+                <img
+                    src="eduford_img/certificate.jpg"
+                    alt="Online education and certificates">
+
+                <span class="blog-date">
+                    <i class="fa-regular fa-calendar"></i>
+                    2026 Education Update
+                </span>
+
+                <h1>
+                    Certificates & Online Programs For 2026
+                </h1>
+
+                <p>
+                    Arise University is expanding its digital learning
+                    opportunities with flexible certificate and online
+                    programs.
+                </p>
+
+                <p>
+                    Online education allows students to learn from
+                    different locations while developing practical
+                    skills for today's changing job market.
+                </p>
+
+                <p>
+                    Our technology-focused programs introduce students
+                    to areas such as Artificial Intelligence, Data Science,
+                    Machine Learning, Cyber Security and Business Analytics.
+                </p>
+
+
+                <!-- Blog cards -->
+
+                <div class="blog-mini-grid">
+
+                    <div class="blog-mini-card">
+
+                        <i class="fa-solid fa-brain"></i>
+
+                        <h3>AI in Education</h3>
+
+                        <p>
+                            Discover how artificial intelligence
+                            can support personalized learning.
+                        </p>
+
+                    </div>
+
+
+                    <div class="blog-mini-card">
+
+                        <i class="fa-solid fa-chart-column"></i>
+
+                        <h3>Data Science Careers</h3>
+
+                        <p>
+                            Explore the skills required for
+                            modern data careers.
+                        </p>
+
+                    </div>
+
+
+                    <div class="blog-mini-card">
+
+                        <i class="fa-solid fa-code"></i>
+
+                        <h3>Learn Programming</h3>
+
+                        <p>
+                            Practical strategies for becoming
+                            a better programmer.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Comment -->
+
+                <div class="comment-box">
+
+                    <h3>Leave a Comment</h3>
+
+                    <form
+                        class="comment-form"
+                        onsubmit="submitComment(event)">
+
+                        <input
+                            type="text"
+                            id="commentName"
+                            placeholder="Enter Name"
+                            required>
+
+                            <input
+                            type="text"
+                            id="commentName"
+                            placeholder="Enter phone number"
+                            required>
+                        <input
+                            type="email"
+                            placeholder="Enter Email"
+                            required>
+
+                        <textarea
+                            id="commentText"
+                            rows="5"
+                            placeholder="Your Comment"
+                            required></textarea>
+
+                        <button
+                            type="submit"
+                            class="hero-btn red-btn">
+                            POST COMMENT
+                        </button>
+
+                    </form>
+
+                    <p id="commentStatus"></p>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= SIDEBAR ================= -->
+
+            <div class="blog-right">
+
+                <h2>Post Categories</h2>
+
+                <div>
+                    <span>Business Analytics</span>
+                    <span>56</span>
+                </div>
+
+                <div>
+                    <span>Machine Learning</span>
+                    <span>78</span>
+                </div>
+
+                <div>
+                    <span>Data Science</span>
+                    <span>23</span>
+                </div>
+
+                <div>
+                    <span>Cyber Security</span>
+                    <span>73</span>
+                </div>
+
+                <div>
+                    <span>Artificial Intelligence</span>
+                    <span>64</span>
+                </div>
+
+                <div>
+                    <span>Commerce</span>
+                    <span>89</span>
+                </div>
+
+                <div>
+                    <span>Engineering</span>
+                    <span>45</span>
+                </div>
+
+
+                <div class="blog-ai-card">
+
+                    <i class="fa-solid fa-robot"></i>
+
+                    <h3>Need help?</h3>
+
+                    <p>
+                        Ask Arise AI about programming,
+                        AI or Data Science.
+                    </p>
+
+                    <button onclick="openAI()">
+                        Ask AI
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <section class="footer">
+
+        <h4>Arise University</h4>
+
+        <p>
+            Education, innovation and technology for a better future.
+        </p>
+
+        <div class="icons">
+
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 Arise University. All Rights Reserved.
+        </p>
+
+    </section>
+
+
+    <!-- ================= AI ================= -->
+
+    <button class="ai-floating-btn" onclick="openAI()">
+        <i class="fa-solid fa-robot"></i>
+    </button>
+
+
+    <div class="ai-chat" id="aiChat">
+
+        <div class="ai-header">
+
+            <div>
+                <i class="fa-solid fa-robot"></i>
+                <strong>Arise AI Assistant</strong>
+                <small>Online • Study Support</small>
+            </div>
+
+            <button onclick="closeAI()">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+        <div class="ai-messages" id="aiMessages">
+
+            <div class="ai-message bot">
+                Hi! 👋 Ask me about AI, Data Science,
+                programming or university courses.
+            </div>
+
+        </div>
+
+        <div class="ai-input">
+
+            <input
+                type="text"
+                id="aiInput"
+                placeholder="Ask Arise AI..."
+                onkeydown="handleAIKey(event)">
+
+            <button onclick="sendAIMessage()">
+                <i class="fa-solid fa-paper-plane"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+
+        const navLinks =
+            document.getElementById("navLinks");
+
+        function showMenu() {
+            navLinks.style.right = "0";
+        }
+
+        function hideMenu() {
+            navLinks.style.right = "-250px";
+        }
+
+
+        function toggleTheme() {
+
+            document.body.classList.toggle("dark-mode");
+
+            const icon =
+                document.querySelector(".theme-btn i");
+
+            if (document.body.classList.contains("dark-mode")) {
+
+                icon.className = "fa-solid fa-sun";
+
+                localStorage.setItem("theme", "dark");
+
+            } else {
+
+                icon.className = "fa-solid fa-moon";
+
+                localStorage.setItem("theme", "light");
+
+            }
+
+        }
+
+
+        if (localStorage.getItem("theme") === "dark") {
+
+            document.body.classList.add("dark-mode");
+
+            const icon =
+                document.querySelector(".theme-btn i");
+
+            icon.className = "fa-solid fa-sun";
+
+        }
+
+
+        function submitComment(event) {
+
+            event.preventDefault();
+
+            const name =
+                document.getElementById("commentName").value;
+
+            document.getElementById("commentStatus").innerHTML =
+                "Thank you, " + name +
+                "! Your comment has been received.";
+
+            event.target.reset();
+
+        }
+
+
+        function openAI() {
+
+            document
+                .getElementById("aiChat")
+                .classList.add("open");
+
+        }
+
+
+        function closeAI() {
+
+            document
+                .getElementById("aiChat")
+                .classList.remove("open");
+
+        }
+
+
+        function handleAIKey(event) {
+
+            if (event.key === "Enter") {
+                sendAIMessage();
+            }
+
+        }
+
+
+        function sendAIMessage() {
+
+            const input =
+                document.getElementById("aiInput");
+
+            const question =
+                input.value.trim();
+
+            if (!question) return;
+
+            addMessage(question, "user");
+
+            input.value = "";
+
+            setTimeout(function() {
+
+                addMessage(
+                    getAIResponse(question),
+                    "bot"
+                );
+
+            }, 400);
+
+        }
+
+
+        function addMessage(text, type) {
+
+            const box =
+                document.getElementById("aiMessages");
+
+            const message =
+                document.createElement("div");
+
+            message.className =
+                "ai-message " + type;
+
+            message.innerHTML = text;
+
+            box.appendChild(message);
+
+            box.scrollTop =
+                box.scrollHeight;
+
+        }
+
+
+        function getAIResponse(question) {
+
+            const q =
+                question.toLowerCase();
+
+            if (q.includes("ai")) {
+
+                return `
+                    🤖 AI is used in areas such as
+                    education, healthcare, finance,
+                    robotics and intelligent software.
+                `;
+
+            }
+
+            if (q.includes("data")) {
+
+                return `
+                    📊 Data Science combines programming,
+                    statistics, data analysis and machine learning
+                    to discover useful insights from data.
+                `;
+
+            }
+
+            if (q.includes("program")) {
+
+                return `
+                    💻 Start programming with Python.
+                    Practice small projects regularly and
+                    gradually move toward data structures,
+                    web development or AI.
+                `;
+
+            }
+
+            return `
+                🤖 I can help with AI, programming,
+                Data Science and courses.
+            `;
+
+        }
+
+    </script>
+
+</body>
+
+</html>
